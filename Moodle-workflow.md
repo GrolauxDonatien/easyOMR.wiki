@@ -1,0 +1,1 @@
+When used in conjunction with Moodle Offline Quizz, easyOMR replaces the manual correction of the scanned forms.
