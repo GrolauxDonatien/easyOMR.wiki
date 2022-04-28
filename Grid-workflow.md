@@ -13,10 +13,10 @@ In this workflow, easyOMR is used to create the response grid that corresponds t
 
 ![Response grid template](https://github.com/GrolauxDonatien/GrolauxDonatien/blob/main/easyOMRScreenshots/gridtemplate.png?raw=true)
 
-5. A template PDF file is now created in the `template` folder of your project. Print a copy for each student, let them pass the test, and scan the results.
+5. A template PDF file is now created in the `template` folder of your project. Print a copy for each student, let them pass the test, and scan the results. 
 6. There is now also a `scans` folder in your project folder: put all the scan files there. The supported file formats are: "bmp", "pbm", "pgm", "ppm", "sr", "ras", "jpeg", "jpg", "jpe", "jp2", "tiff", "tif", and "png".
 
-7. easyOMR recognizes the PDF template automatically. Click on the scans tab, and the button `Click here to proceed...`
+7. Click on the scans tab, and the button `Click here to proceed...`
 
 ![Manual scans correction](https://github.com/GrolauxDonatien/GrolauxDonatien/blob/main/easyOMRScreenshots/scans.png?raw=true)
 
