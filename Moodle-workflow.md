@@ -1,6 +1,9 @@
 When used in conjunction with Moodle Offline Quizz, easyOMR replaces the manual correction of the scanned forms.
 
 1. In Moodle, create an Offline Moodle Quizz, set up questions, and download and save the response grid PDF file.
+
+![Moodle grid](https://github.com/GrolauxDonatien/GrolauxDonatien/blob/main/easyOMRScreenshots/moodlegrid.png?raw=true)
+
 2. Print a response grid for each student, let them fill their responses, and scan the results.
 3. Create a folder on your computer: this will be your easyOMR project folder.
 4. Inside this folder, create a sub-folder `template` and put the response grid PDF file in it.
