@@ -24,4 +24,4 @@ When used in conjunction with Moodle Offline Quizz, easyOMR replaces the manual 
 
 ![Project folder structure](https://github.com/GrolauxDonatien/GrolauxDonatien/blob/main/easyOMRScreenshots/export.png?raw=true)
 
-10. When all scans are corrected, click on `Export`, then on `Export scans for Moodle import, zip format` and let it run for a short while. When finished, in the `export` folder of your project, there will be one or more zip files. They contain cleaned versions of the scans which you can then import back into Moodle instead of the real scans. Moodle will recognize them with no faults, and grade them as configured by your quizz.
+10. When all scans are corrected, click on `Export`, then on `Export scans for Moodle import, zip format` and let it run for a short while. When finished, in the `export` folder of your project, there will be one or more zip files. They contain cleaned versions of the scans which you can then import back into Moodle instead of the real scans. Moodle will recognize them with no more manual correction needed, and grade them as configured by your quizz.
