@@ -24,7 +24,7 @@ In this workflow, easyOMR provides a Word template document. Edit this document 
 
 8. Click on the scans tab, and the button `Click here to proceed...`
 
-![Manual scans correction](https://github.com/GrolauxDonatien/GrolauxDonatien/blob/main/easyOMRScreenshots/scans.png?raw=true)
+![Manual scans correction](https://github.com/GrolauxDonatien/GrolauxDonatien/blob/main/easyOMRScreenshots/wordscans.png?raw=true)
 
 9. After a while, the scans appear on the left side of the window. By default, only the problematic scans are displayed, but that can be changed by using the filters at the top of the window. The top-right toolbar enables defining the corners of the scan, which group/page it belongs to, change every ambiguous boxes (they are in blue) to either untick or tick, and save your corrections. You can also click on any box in the scanned image to toggle between ticked and unticked. Tip: you can also save your corrections by pressing Control+S, which also selects the next scan needing correction.
 
