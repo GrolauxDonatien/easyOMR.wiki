@@ -10,8 +10,8 @@ When used in conjunction with Moodle Offline Quizz, easyOMR replaces the manual 
 
 3. Create a folder on your computer: this will be your easyOMR project folder.
 4. Inside this folder, create a sub-folder `template` and put the response grid PDF file in it.
-5. Optionally, export the list of enrolled users to an Excel spreadsheet and put it also in the `template` sub-folder. To achieve this, in Moodle, Go to the course and click Grades and then Export and then Excel spreadsheet. With this information, easyOMR will display the names of the students corresponding to the id number found on each scans.
-6. Inside the project folder, create a second sub-folder named `scans` and put all the scans file there. The supported file formats are: "bmp", "pbm", "pgm", "ppm", "sr", "ras", "jpeg", "jpg", "jpe", "jp2", "tiff", "tif", and "png".
+5. Optionally, export the list of enrolled users to an Excel spreadsheet and put it also in the `template` sub-folder. To achieve this, in Moodle, Go to the course and click Grades and then Export and then Excel spreadsheet. With this information, easyOMR will display the names of the students corresponding to the id number found on each scan.
+6. Inside the project folder, create a second sub-folder named `scans` and put all the scans file there. The supported file formats are: "bmp", "pbm", "pgm", "ppm", "sr", "ras", "jpeg", "jpg", "jpe", "jp2", "tiff", "tif", "png", and "pdf".
 7. Run easyOMR, Open a project and select your folder.
 
 ![Project folder structure](https://github.com/GrolauxDonatien/GrolauxDonatien/blob/main/easyOMRScreenshots/template.png?raw=true)
