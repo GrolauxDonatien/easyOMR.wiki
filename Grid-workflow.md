@@ -13,14 +13,14 @@ In this workflow, easyOMR is used to create the response grid that corresponds t
 
 ![Response grid template](https://github.com/GrolauxDonatien/GrolauxDonatien/blob/main/easyOMRScreenshots/gridtemplate.png?raw=true)
 
-5. A template PDF file is now created in the `template` folder of your project. Print a copy for each student, let them pass the test, and scan the results. 
+5. A template PDF file is now created in the `template` folder of your project. You can zoom the image by using Control+the mouse wheel. Print a copy for each student, let them pass the test, and scan the results. 
 6. There is now also a `scans` folder in your project folder: put all the scan files there. The supported file formats are: "bmp", "pbm", "pgm", "ppm", "sr", "ras", "jpeg", "jpg", "jpe", "jp2", "tiff", "tif", and "png".
 
 7. Click on the scans tab, and the button `Click here to proceed...`
 
 ![Manual scans correction](https://github.com/GrolauxDonatien/GrolauxDonatien/blob/main/easyOMRScreenshots/scans.png?raw=true)
 
-8. After a while, the scans appear on the left side of the window. By default, only the problematic scans are displayed, but you can change that by changing the filters at the top of the window. The top-right toolbar enables defining the corners of the scan, which group/page it belongs to, change whole ambiguous (blue) boxes to either untick or tick, and save your corrections. You can also click on any box in the scanned image to toggle between ticked and unticked. Tip: you can also save your corrections by pressing Control+S, which also selects the next scan needing correction.
+8. After a while, the scans appear on the left side of the window. By default, only the problematic scans are displayed, but you can change that by changing the filters at the top of the window. The top-right toolbar enables defining the corners of the scan, which group/page it belongs to, change every ambiguous boxes (they are in blue) to either untick or tick, and save your corrections. You can also click on any box in the scanned image to toggle between ticked and unticked. Tip: you can also save your corrections by pressing Control+S, which also selects the next scan needing correction.
 
 ![Export](https://github.com/GrolauxDonatien/GrolauxDonatien/blob/main/easyOMRScreenshots/exportnomoodle.png?raw=true)
 
