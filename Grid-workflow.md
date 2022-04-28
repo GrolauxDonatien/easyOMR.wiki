@@ -1,4 +1,4 @@
-In this workflow, easyOMR is used to create the response grid that corresponds to a questionnaire that you manage separately.
+In this workflow, easyOMR is used to create the response grid that corresponds to a questionnaire that you manage separately. Grading is performed by using an Excel spreadsheet.
 
 1. Create a folder on your computer: this will be your easyOMR project folder.
 2. Run easyOMR, Open a project and select your folder.
