@@ -33,9 +33,5 @@ In this workflow, easyOMR is used to create the response grid that corresponds t
 10. A `results.xlsx` file has been created in the `export` folder of your projet. In Excel, this worksheet contains three sheets:
 > * `Scans` contains the responses raw data.
 > * `Corrections` allows grading the responses. For each question, all combinations met in the actual responses from the students are presented. You must provide the grading for each response.
-> * `Points` contains the responses raw data. Base on your inputs from the `Corrections` sheet, a grade is computed automatically.
+> * `Points`: based on your inputs from the `Corrections` sheet, a grade is computed automatically for each student.
 If the grading system provided in this Excel file does not suit your needs, just keep the raw data and delete the other sheets, then implement whatever grading system you need.
-
-
-
- and let it run for a short while. When finished, in the `export` folder of your project, there will be one or more zip files. They contain cleaned versions of the scans which you can then import back into Moodle instead of the real scans. Moodle will recognize them with no more manual correction needed, and grade them as configured by your quizz.
