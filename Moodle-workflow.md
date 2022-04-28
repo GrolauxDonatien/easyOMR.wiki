@@ -7,7 +7,7 @@ When used in conjunction with Moodle Offline Quizz, easyOMR replaces the manual 
 2. Print a response grid for each student, let them fill their responses, and scan the results.
 
 ![Project folder structure](https://github.com/GrolauxDonatien/GrolauxDonatien/blob/main/easyOMRScreenshots/projectfolders.png?raw=true)
-o
+
 3. Create a folder on your computer: this will be your easyOMR project folder.
 4. Inside this folder, create a sub-folder `template` and put the response grid PDF file in it.
 5. Optionally, export the list of enrolled users to an Excel spreadsheet and put it also in the `template` sub-folder. To achieve this, in Moodle, Go to the course and click Grades and then Export and then Excel spreadsheet. With this information, easyOMR will display the names of the students corresponding to the id number found on each scans.
