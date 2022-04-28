@@ -26,9 +26,9 @@ In this workflow, easyOMR is used to create the response grid that corresponds t
 
 9. When all scans are corrected, click on `Export`, then on `Export Excel`. 
 
-![Excel Scans sheet](https://github.com/GrolauxDonatien/GrolauxDonatien/blob/main/easyOMRScreenshots/excelcorrections.png?raw=true)
-![Excel Corrections sheet](https://github.com/GrolauxDonatien/GrolauxDonatien/blob/main/easyOMRScreenshots/excelpoints.png?raw=true)
-![Excel Points sheet](https://github.com/GrolauxDonatien/GrolauxDonatien/blob/main/easyOMRScreenshots/excelscans.png?raw=true)
+![Excel Scans sheet](https://github.com/GrolauxDonatien/GrolauxDonatien/blob/main/easyOMRScreenshots/excelscans.png?raw=true)
+![Excel Corrections sheet](https://github.com/GrolauxDonatien/GrolauxDonatien/blob/main/easyOMRScreenshots/excelcorrections.png?raw=true)
+![Excel Points sheet](https://github.com/GrolauxDonatien/GrolauxDonatien/blob/main/easyOMRScreenshots/excelpoints.png?raw=true)
 
 10. A `results.xlsx` file has been created in the `export` folder of your projet. In Excel, this worksheet contains three sheets:
 > * `Scans` contains the responses raw data.
