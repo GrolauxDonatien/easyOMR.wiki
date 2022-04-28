@@ -7,14 +7,16 @@ In this workflow, easyOMR provides a Word template document. Edit this document 
 
 3. Click on the `Edit...` button on the top right, and then on `3) Mixed document`, then on `Continue`.
 
-![Edit response grid](https://github.com/GrolauxDonatien/GrolauxDonatien/blob/main/easyOMRScreenshots/editgrid.png?raw=true)
+![Word template](https://github.com/GrolauxDonatien/GrolauxDonatien/blob/main/easyOMRScreenshots/wordtemplate.png?raw=true)
 
-4. Configure your response grid using the buttons, and click `Save`to finish.
+4. A custom Word template was created in the `template` folder inside your project folder. While easyOMR does not directly support Word documents, it does support the PDF file format, and uses that instead.
 
-![Response grid template](https://github.com/GrolauxDonatien/GrolauxDonatien/blob/main/easyOMRScreenshots/gridtemplate.png?raw=true)
 
-5. A template PDF file is now created in the `template` folder of your project. You can zoom the image by using Control+the mouse wheel. Print a copy for each student, let them pass the test, and scan the results. 
-6. There is also a `scans` folder in your project folder: put all the scan files there. The supported file formats are: "bmp", "pbm", "pgm", "ppm", "sr", "ras", "jpeg", "jpg", "jpe", "jp2", "tiff", "tif", and "png".
+![Word template](https://github.com/GrolauxDonatien/GrolauxDonatien/blob/main/easyOMRScreenshots/wordtemplate.png?raw=true)
+
+5. Use Word to edit the custom template. When done, export the file to PDF (either using Save As... and selecting the PDF file format, or printing your document using the Microsoft PDF virtual printer).
+
+6. Print a copy for each student, let them pass the test, and scan the results. There is also a `scans` folder in your project folder: put all the scan files there. The supported file formats are: "bmp", "pbm", "pgm", "ppm", "sr", "ras", "jpeg", "jpg", "jpe", "jp2", "tiff", "tif", and "png".
 
 7. Click on the scans tab, and the button `Click here to proceed...`
 
