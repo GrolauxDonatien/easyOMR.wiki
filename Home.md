@@ -1,5 +1,5 @@
 # User Manual
 Several workflows are possible:
-* Use easyOMR in conjunction with [[Moodle Offline Quizz Module|Moodle workflow]].
-* Use easyOMR alone to [[create grid forms|Grid workflow]].
-* Use easyOMR in conjunction with Word to create [[custom mixed question/answer forms|Word workflow]].
+* Use easyOMR in conjunction with [[Moodle Offline Quizz Module|Moodle workflow]]. In this workflow, you use Moodle to configure an offline quizz and create the corresponding response grid. You use easyOMR to process the scans of the responses, and export clean scans that you then import into Moodle for grading. The benefit of this workflow is a better recognition of the marks, much faster manual correction of the scans, and avoid some Moodle bugs associated to this process.
+* Use easyOMR alone to [[create grid forms|Grid workflow]]. In this workflow, you create a questionnaire using any tool you like, and students use the response grid created by easyOMR to respond. You use easyOMR to process the scans of the responses, and export the results to Excel for grading.
+* Use easyOMR in conjunction with Word for [[custom mixed question/answer forms|Word workflow]]. In this workflow, you use Word to edit a template provided by easyOMR. The Word document mixes the questions and the boxes used by OMR. You use easyOMR to group the boxes that are part of the same question, process the scans of the responses, and export the result to Excel for grading.
