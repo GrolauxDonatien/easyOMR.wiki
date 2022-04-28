@@ -18,7 +18,7 @@ In this workflow, easyOMR provides a Word template document. Edit this document 
 
 ![Edit box groups](https://github.com/GrolauxDonatien/GrolauxDonatien/blob/main/easyOMRScreenshots/editboxgroups.png?raw=true)
 
-6. Back in easyOMR, the `Edit...` button in the `Template` tab brings an editor where you can change the grouping of the boxes that create individual questions.
+6. Back in easyOMR, the `Edit...` button in the `Template` tab brings an editor where you can change the grouping of the boxes that create individual questions, if needed.
 
 7. When finished, print a copy for each student, let them pass the test, and scan the results. There is also a `scans` folder in your project folder: put all the scan files there. The supported file formats are: "bmp", "pbm", "pgm", "ppm", "sr", "ras", "jpeg", "jpg", "jpe", "jp2", "tiff", "tif", "png", and "pdf".
 
