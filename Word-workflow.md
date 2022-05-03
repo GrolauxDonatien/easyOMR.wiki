@@ -1,6 +1,6 @@
 In this workflow, easyOMR provides a Word template document. Edit this document to mix the questions and response boxes to be later recognized by easyOMR. Grading is performed by using an Excel spreadsheet.
 
-1. Create a folder on your computer: this will be your easyOMR project folder.
+1. Create a new, empty folder on your computer: this will be your easyOMR project folder.
 2. Run easyOMR, Open a project and select your folder.
 
 ![Select type of project dialog box](https://github.com/GrolauxDonatien/GrolauxDonatien/blob/main/easyOMRScreenshots/customselect.png?raw=true)
